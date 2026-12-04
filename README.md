@@ -4,6 +4,8 @@
 
 Data analyst with 4+ years of professional experience, combining data quality, business intelligence and automation. Economist and doctoral student at the University of Seville.
 
+[Professional website](https://ezequielmagec.github.io/professional-portfolio/)
+
 ## Selected work
 
 - [Professional portfolio](https://github.com/EzequielMagec/professional-portfolio) — case studies, independent examples and tests.
